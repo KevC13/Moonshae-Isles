@@ -559,8 +559,73 @@ IF COMBAT BEGINS:
 ---
 
 
-THE WEREWOLF LAIR
+==🟢THE WEREWOLF LAIR==
+
+- END ROUND (ROLL PER DC21 for ARGON BAEL (+6) TO HEAR AND JOIN)
+	- SUCCESS: ARGON BAEL AND PACKMASTER JOIN (takes 1 round to enter)
+- LAST WEREWOLF STANDING
+	- DC12 INT = Try to use the captives as hostages 
+	- DC20 INT = Go for Argon Bael
+- Lady Aine (Anya) Fendigaid
+	- Malnourished and dirty, but still sharp eyed and trying to encourage those around her.
+	- Knows that Argon Bael is up in his personal lair (DC15 PER to know he is with one of his pack masters).
+	- The werewolves have been keeping them well enough to be "fit for sacrifice", but heard them talking of using the rest for sport wants the druid's goal was accomplished.
+
+==🟡ARGON BAEL'S LAIR==
 
 LOOT:
 
+ARGON'S CORPSE = Mantle of the Pack Lord, Warhammer +1
 
+CHEST: 
+- 2 Deep Crimson Red Rubies (5000GP EACH)
+- 3,000 SP
+- 5,000 GP
+- 1,000 PP
+
+WALLS
+ - ARMOR
+	 - Studded Leather
+	 - Hide Armor
+	 - Half Plate Armor
+	 - Pile of Spare Pieces of Armor (Searching finds a Force Gauntlet)
+	 - 3 Shields (2 round)
+- WEAPONS
+	- Rapier, Scimitar, Shortsword, 2 Longswords, Mace, Pike, Lance, Longbow and quiver of 20 arrows
+
+DESK
+- TRAY OF RINGS
+	- 12 wolf's head rings
+	- 4 gold rings (worth 10GP each)
+	- A plain stone ring (Ring of Stone)
+	- A ring with a green vine like band a red rose on top
+- DARK DRUID CORRESPONDENCE (10 minutes to INV)
+	- I have sent you one of my most trusted "enlightened" druids to aid in fully corrupting the darkwell int he Marsh. Provide him with sacrifices and when Kazgoroth arises this island shall be yours once again. 
+	- I have already corrupted the darkwell on Gwynetth in the Fens of the Fallon, and now head towards the Norland and Alaron to complete corrupted lines of power needed to open the gateway for Kazgoroth. If you must reach me, my druid knows how.
+	- Beware a group of "Her" agents have slipped through my grasp. They are formidable and must be dealt with. Do not play with these ones, as you usually like to. Destroy them immediately. 
+				- The southern forest of Nordland
+				- Dernall Forest on Alaron
+
+
+==🟡LEAVING MORAY==
+
+1. CAER MORAY: CHARTER A BOAT
+	- TO CAER CALLIDYR: 500 mile trip
+		- CAPTAIN: Dylan Murray
+		- 50GP per person
+			- Cheaper if you have sailing experience and want to work
+		- Large Safe Water Galley
+			- Takes 5 days
+	- TO NORDLAND: Smugglers boat
+		- CAPTAIN: Grainne O'Malley
+		- 100GP per person
+		- 75 miles: 2 day trip on a small sailing vessel
+		- Dangerous waters
+			- Northlanders will attack anyone caught trying to land on their shores
+				- 1:5 odds of being spotted
+				- 1:20 we get caught if we flee immediately
+				- Worse the longer you linger
+			- Drops at the rocky coast at the southern most tip of the island
+				- On your own by foot after that
+	- IN CAER MORAY
+		- SOL: The leatherworker has finished the armor: Shadow Dragon Studded Leather
