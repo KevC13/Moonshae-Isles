@@ -608,8 +608,28 @@ DESK
 
 
 ==🟡LEAVING MORAY==
+1. LEAVING THE WEREWOLF LAIR
+	- You know the traps and the terrain now
+		- 20% chance of encountering danger
+		- Three D20 rolls (SURVIVAL DC5)
+			- FAIL: Roll d4
+				- 1: Shambling Mound Encounter
+				- 2: Swamp Hag Encounter
+				- 3: Lizard Folk Encounter
+				- 4: Trap Encounter (Mud Trap DC12 DEX to avoid)
 
-1. CAER MORAY: CHARTER A BOAT
+2. CAER MORAY RETURN
+	- Lady Aine plans to speak with Lord Dadgar
+		- Now that the Black Blood Tribe is no more
+		- Wants to discuss a timeline for returning to Dynnegal.
+			- Aid from Caer Moray in cleaning up and repairing damage. (DC10 PER with ADV)
+			- Send an emissary to King Derid Kendrick asking to provide settlement incentives (No roll -  representative suggestions?)
+				- Has a typical representative appointed by the King, Finnegan Kelly, that can be reached. 
+			- A small squad of soldiers from Caer Moray to temporarily be stationed at Dynnegal to aid in supporting the remaining soldiers, while repairs, recruitment and resettlement occurs
+			- Formally declare Eamon the new Lord of Dynnegal. (No roll)
+			- 
+
+3. CAER MORAY: CHARTER A BOAT
 	- TO CAER CALLIDYR: 500 mile trip
 		- CAPTAIN: Dylan Murray
 		- 50GP per person
@@ -629,3 +649,9 @@ DESK
 				- On your own by foot after that
 	- IN CAER MORAY
 		- SOL: The leatherworker has finished the armor: Shadow Dragon Studded Leather
+
+4. MOONWELL PORTAL 
+	- Return to the Dynnegall Moonwell 
+	- Fink uses skill to open a portal 
+		- A: Northeast to Alaron and the moonwell set in small grove of trees. You see people laying flowers around the borders, and coming to pray at the moonwell. An old druid with a kind smile and a long white beard speaks with the people who have made the pilgrimage. 
+		- B: North to Nordland and the moonwell located in a dark mountain cave
